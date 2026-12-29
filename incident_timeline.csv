@@ -1,0 +1,7 @@
+time,event,source,assessment
+Day 1 08:05,User reports suspicious attachment,Help desk ticket,Claim notification; attachment origin not independently validated
+Day 1 08:42,File-access interruptions reported,Operations incident ticket,"Reported business impact, not attribution"
+Day 1 09:10,Security team isolates affected endpoint,Incident response record,Containment action; extent of compromise still unknown
+Day 1 11:30,Application outage confirmed,Service monitoring record,Outage onset and duration require correlation with financial records
+Day 2 12:00,Partial service restored,Service restoration record,Partial capacity; compare actual revenue during recovery
+Day 4 08:30,Normal service restored,Operations recovery report,Validate recovery time and reconciliation against final records
